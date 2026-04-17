@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Öğrenci Not Hesaplama</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Öğrenci Not Hesaplama</h1>
+
+        <form id="notFormu" class="form-box" onsubmit="return false;">
+            <div class="input-group">
+                <input type="text" id="adSoyad" placeholder="Ad Soyad" required>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="vizeNotu" placeholder="Vize Notu (0-100)" required>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="finalNotu" placeholder="Final Notu (0-100)" required>
+            </div>
+
+            <button type="button" class="btn-hesapla" onclick="hesapla()">Hesapla</button>
+        </form>
+
+        <div id="sonucKutusu" class="sonuc-box" style="display:none;">
+            <h3 id="sonucAd"></h3>
+            <p>Ortalama: <span id="sonucOrtalama"></span></p>
+            <p>Harf Notu: <span id="sonucHarf"></span></p>
+            <p>Durum: <span id="sonucDurum"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

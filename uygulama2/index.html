@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birim Dönüştürücü</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Birim Dönüştürücü</h1>
+
+            <div class="form-group">
+                <label for="deger">Değer Giriniz:</label>
+                <input type="text" id="deger" placeholder="Örn: 50">
+            </div>
+
+            <div class="form-group">
+                <label for="donusumTipi">Dönüşüm Tipi:</label>
+                <select id="donusumTipi">
+                    <optgroup label="Sıcaklık">
+                        <option value="celsius-fahrenheit">Celsius -&gt; Fahrenheit</option>
+                        <option value="fahrenheit-celsius">Fahrenheit -&gt; Celsius</option>
+                        <option value="celsius-kelvin">Celsius -&gt; Kelvin</option>
+                        <option value="kelvin-celsius">Kelvin -&gt; Celsius</option>
+                    </optgroup>
+                    <optgroup label="Uzunluk">
+                        <option value="metre-kilometre">Metre -&gt; Kilometre</option>
+                        <option value="kilometre-metre">Kilometre -&gt; Metre</option>
+                        <option value="metre-mil">Metre -&gt; Mil</option>
+                        <option value="mil-metre">Mil -&gt; Metre</option>
+                    </optgroup>
+                    <optgroup label="Ağırlık">
+                        <option value="kilogram-gram">Kilogram -&gt; Gram</option>
+                        <option value="gram-kilogram">Gram -&gt; Kilogram</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <button type="button" class="btn-hesapla" onclick="donustur()">Hesapla</button>
+
+            <div id="sonucKutusu" class="sonuc-box" style="display:none;">
+                <span id="sonucMetni">Sonuç: </span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
